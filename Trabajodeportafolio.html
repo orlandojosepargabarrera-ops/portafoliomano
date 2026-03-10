@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio CV - Santiago Villabon</title>
+
+    <!--Bootstrap 5 CSS-->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!--Font Awesome CSS-->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!--Css Personalizado-->
+    <link href="styles-portafolio.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- ========================
+     BARRA DE NAVEGACIÓN
+    =============================-->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#inicio">
+          <i class="fas fa-code"></i>Santiago <span>.Dev</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#inicio">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#acerca">Acerca de mí</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#habilidades">Habilidades</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experiencia">Experiencia</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#proyectos">Proyectos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#educacion">Educación</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- ========================
+     SECCIÓN HERO
+    =============================-->
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <svg
+          class="hero-image"
+          viewBox="0 0 200 200"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <rect width="200" height="200" fill="#3498db" />
+          <circle cx="100" cy="70" r="35" fill="#ecf0f1" />
+          <ellipse cx="100" cy="140" rx="50" ry="45" fill="#ecf0f1" />
+        </svg>
+        <h1>Santiago Jose Villabon Medina</h1>
+        <p class="subtitle">Ingeniero Mecatrónico</p>
+        <p class="description">
+          Especializado en Mecánica y Robótica. Apasionado por la innovación tecnológica y la automatización.
+        </p>
+        <a href="#contacto" class="btn btn-primary-custom">¡Empecemos!</a>
+      </div>
+    </section>
+    <!-- ========================
+     SECCIÓN ACERCA DE MI
+    =============================-->
+    <section id="acerca" class="about">
+      <div class="container">
+        <h2 class="section-title">Acerca de Mí</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <h3>Ingeniero Mecatrónico - 19 años</h3>
+            <p>
+              Joven apasionado por la ingeniería mecatrónica con especial interés en mecánica y robótica. Me caracterizo por mi creatividad, capacidad de análisis y dedicación para desarrollar soluciones innovadoras que integren sistemas mecánicos, electrónicos y de control.
+            </p>
+            <p>
+              Mi formación académica y proyectos personales me han permitido adquirir habilidades en diseño asistido por computadora, programación de sistemas embebidos y control de procesos automatizados. Busco constantemente nuevos desafíos que me permitan crecer profesionalmente y aportar valor a los equipos de trabajo.
+            </p>
+          </div>
+          <div>
+            <ul class="info-list">
+              <li><strong>Nombre:</strong> <span>Santiago Jose Villabon Medina</span></li>
+              <li>
+                <strong>Email:</strong>
+                <span
+                  ><a
+                    href="mailto:sjvillabon-2024a@corhuila.edu.co"
+                    style="color: var(--secondary-color)"
+                    >sjvillabon-2024a@corhuila.edu.co</a
+                  ></span
+                >
+              </li>
+              <li><strong>Ubicación:</strong> <span>Colombia</span></li>
+              <li><strong>Edad:</strong> <span>19 años</span></li>
+              <li>
+                <strong>Especialización:</strong>
+                <span>Mecánica y Robótica</span>
+              </li>
+              <li>
+                <strong>Disponibilidad:</strong>
+                <span>Abierto a oportunidades</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+     SECCIÓN HABILIDADES
+    =============================-->
+    <section id="habilidades" class="skills">
+        <div class="container">
+            <h2 class="section-title">Habilidades</h2>
+            <div class="skills-grid">
+                <!--Ingeniería y Diseño-->
+                <div class="skill-card" data-skill="ingenieria">
+                    <h4><i class="fas fa-cog"></i>Ingeniería y Diseño</h4>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>SolidWorks</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>AutoCAD</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 92%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Diseño Mecánico</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Robótica</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instrumentos Musicales -->
+                <div class="skill-card" data-skill="musica">
+                    <h4><i class="fas fa-music"></i> Instrumentos Musicales</h4>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Guitarra Acústica</span>
+                            <span>98%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 98%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Guitarra Eléctrica</span>
+                            <span>96%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 96%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Bajo Eléctrico</span>
+                            <span>94%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 94%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Ukelele</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 92%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Herramientas y Software -->
+                <div class="skill-card" data-skill="tools">
+                    <h4><i class="fas fa-tools"></i> Otras Herramientas</h4>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Programación (Python/C++)</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Office (Excel, Word)</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Sistemas de Control</span>
+                            <span>87%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 87%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Impresión 3D</span>
+                            <span>86%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--target: 86%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
+     SECCIÓN EXPERIENCIA LABORAL (NUEVA)
+    =============================-->
+    <section id="experiencia" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experiencia Laboral</h2>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <h3>Líder de Producto de Bodega</h3>
+                    <h4>Koaj</h4>
+                    <p class="experience-date">Fecha no especificada</p>
+                    <ul>
+                        <li>Responsable de la gestión y organización del inventario en bodega.</li>
+                        <li>Coordinación del equipo de trabajo para asegurar eficiencia en procesos logísticos.</li>
+                        <li>Supervisión de recepción, almacenamiento y despacho de productos.</li>
+                        <li>Implementación de mejoras en el flujo de trabajo y control de stock.</li>
+                    </ul>
+                </div>
+                <div class="experience-card">
+                    <h3>Asesor Comercial</h3>
+                    <h4>Koaj</h4>
+                    <p class="experience-date">Fecha no especificada</p>
+                    <ul>
+                        <li>Atención y asesoramiento personalizado a clientes en punto de venta.</li>
+                        <li>Manejo de caja y facturación de productos.</li>
+                        <li>Cumplimiento de metas de ventas y fidelización de clientes.</li>
+                        <li>Organización y mantenimiento del área de ventas.</li>
+                    </ul>
+                </div>
+                <div class="experience-card">
+                    <h3>Asistente en Digitación y Contaduría</h3>
+                    <h4>Koaj</h4>
+                    <p class="experience-date">Fecha no especificada</p>
+                    <ul>
+                        <li>Registro y actualización de datos en sistemas contables y administrativos.</li>
+                        <li>Apoyo en labores de digitación y organización de documentos financieros.</li>
+                        <li>Asistencia en conciliaciones bancarias y procesos contables básicos.</li>
+                        <li>Manejo de herramientas ofimáticas para elaboración de reportes.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
+     SECCIÓN EDUCACIÓN
+    =============================-->
+    <section id="educacion" class="education">
+        <div class="container">
+            <h2 class="section-title">Educación</h2>
+            <div class="education-card">
+                <h3>Ingeniería Mecatrónica</h3>
+                <h4>Corporación Universitaria del Huila - CORHUILA</h4>
+                <p class="education-date">2024 - Presente</p>
+                <p>Estudiante de ingeniería mecatrónica con enfoque en mecánica y robótica. Desarrollo de proyectos integradores y participación en semilleros de investigación.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
+     SECCIÓN CONTACTO
+    =============================-->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-content">
+                <p>¿Interesado en trabajar conmigo? ¡No dudes en contactarme!</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:sjvillabon-2024a@corhuila.edu.co">sjvillabon-2024a@corhuila.edu.co</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+57 (314) 123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Colombia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <!-- Script Personalizado -->
+    <script src="script-portafolio.js"></script>
+ 
+  </body>
+</html> 
+
+
+
